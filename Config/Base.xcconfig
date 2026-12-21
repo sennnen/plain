@@ -1,0 +1,7 @@
+// Shared build settings. Put your own values in Config/Local.xcconfig (see Local.example.xcconfig).
+PLAIN_ID = com.example.plain
+PLAIN_GROUP = group.$(PLAIN_ID)
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+
+#include? "Local.xcconfig"

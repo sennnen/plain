@@ -1,0 +1,7 @@
+.DS_Store
+Plain.xcodeproj/
+build/
+build-*/
+*.ipa
+Config/Local.xcconfig
+Shared/Seed.json

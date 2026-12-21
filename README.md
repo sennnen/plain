@@ -4,6 +4,8 @@
 
 If you've used text-launcher widgets like *Dumb Phone*, Plain does the same job. The difference is that it's truly see-through, opens apps without bouncing through itself first, and never shows a loading skeleton.
 
+[Plain on my website](https://sennenac.com/#plain)
+
 <p align="center"><img src="docs/hero.png" alt="Plain in the large and medium sizes" width="760"></p>
 
 ## Features
